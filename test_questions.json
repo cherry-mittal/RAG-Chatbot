@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "category": "overview",
+    "question": "What was the primary objective of the Apollo 11 mission?",
+    "reference": "The primary objective of Apollo 11 was to land astronauts on the Moon and return them safely to Earth, fulfilling the national goal set by President Kennedy."
+  },
+  {
+    "id": 2,
+    "category": "crew",
+    "question": "Who were the crew members of Apollo 11 and what were their roles?",
+    "reference": "The Apollo 11 crew consisted of Neil Armstrong as Commander, Buzz Aldrin as Lunar Module Pilot, and Michael Collins as Command Module Pilot."
+  },
+  {
+    "id": 3,
+    "category": "technical",
+    "question": "What experiments were deployed on the lunar surface during Apollo 11?",
+    "reference": "Experiments deployed included the Passive Seismic Experiment (S-031), Solar Wind Composition experiment, Laser Ranging Retroreflector, and Lunar Field Geology (S-059)."
+  },
+  {
+    "id": 4,
+    "category": "timeline",
+    "question": "What was the sequence of events during the Apollo 11 lunar surface EVA?",
+    "reference": "Armstrong descended the ladder first, stepped onto the lunar surface, was followed by Aldrin, they deployed experiments, collected samples, planted the flag, and spoke with President Nixon before returning to the lunar module."
+  },
+  {
+    "id": 5,
+    "category": "technical",
+    "question": "How much lunar material was returned by the Apollo 11 crew?",
+    "reference": "The Apollo 11 crew returned approximately 22 kilograms of lunar material to Earth."
+  },
+  {
+    "id": 6,
+    "category": "disaster_analysis",
+    "question": "What were the last communications from the Challenger crew before the disaster?",
+    "reference": "The last communications from the Challenger crew were recorded in the STS-51L mission audio transcripts shortly before the vehicle broke apart 73 seconds after launch on January 28, 1986."
+  },
+  {
+    "id": 7,
+    "category": "emergency",
+    "question": "What issues did the Apollo 11 crew report during the lunar landing?",
+    "reference": "During the lunar landing, the crew reported program alarms from the guidance computer and had to manually land the Eagle due to the automatic landing target being in a rocky crater field."
+  },
+  {
+    "id": 8,
+    "category": "overview",
+    "question": "What was the Apollo program and how many missions did it include?",
+    "reference": "The Apollo program was NASA's human spaceflight program aimed at landing humans on the Moon. Apollo 11 was the fifth crewed mission and the first to successfully land on the lunar surface."
+  },
+  {
+    "id": 9,
+    "category": "crew",
+    "question": "What did Neil Armstrong say when he first stepped on the Moon?",
+    "reference": "Neil Armstrong said 'This is a small step for a man, but a great leap for mankind' upon first setting foot on the lunar surface."
+  },
+  {
+    "id": 10,
+    "category": "timeline",
+    "question": "When was Apollo 11 launched and when did it land on the Moon?",
+    "reference": "Apollo 11 was launched on July 16, 1969, and landed on the Moon on July 20, 1969."
+  }
+]
